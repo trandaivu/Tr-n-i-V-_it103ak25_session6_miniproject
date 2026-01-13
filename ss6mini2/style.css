@@ -1,0 +1,49 @@
+body {
+    font-family: cursive;
+    background-color: #fff7ed; 
+    color: #3f2a1d;
+    font-size: 18px;
+}
+
+.menu {
+    background-color: #c6e183;
+    text-align: center;
+}
+.menu a {
+    text-decoration: none;
+    color: #e8aa96;
+    font-weight: 600;
+    font-size: 18px;
+}
+h1 {
+    text-align: center;
+    color: #7c2d12;
+    font-size: 32px;
+    background-color: #fcd9b8;
+}
+h2 {
+    color:  #9a3412;
+    font-size: 24px;
+}
+.section {
+    background-color: #fff1e6;
+}
+.service-item {   
+    color: #3f2a1d;   
+}
+.service-item:hover {
+    background-color: #f9dcc4;
+    font-weight: bold;
+}
+
+.footer {
+    background-color: #78350f;
+    color: #fff7ed;
+    text-align: center;
+    font-size: 16px;
+}
+
+ol li:hover {
+    background-color: #78350f;
+    color: yellow;
+}
